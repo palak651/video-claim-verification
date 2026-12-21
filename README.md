@@ -1,10 +1,14 @@
 # How large an error does a video checker notice?
 
-[![Preview image for the 2:59 research explainer video. Select it to play the video in your browser.](media/preview.jpg)](https://cdn.jsdelivr.net/gh/palak651/video-claim-verification@315ae49/media/explainer.mp4)
+In `timing_3`, the blue car's hand-marked stop is 4.79 s. One true statement says the car stopped at 4.79 s, and one false statement says 5.29 s, half a second late. The project asks how large an error like that must be before a video checker notices it, and whether a language model does better than a simple motion rule.
+
+**[View the interactive research page →](https://palakrawat.xyz/research/video-claim-verification/)**
+
+The page includes interactive clay-to-photoreal video comparisons, a paired-window demo, and the research results.
 
 **[Watch the 2:59 research explainer](https://cdn.jsdelivr.net/gh/palak651/video-claim-verification@315ae49/media/explainer.mp4)** · <sub>[download MP4](https://github.com/palak651/video-claim-verification/raw/315ae49/media/explainer.mp4)</sub>
 
-In `timing_3`, the blue car's hand-marked stop is 4.79 s. One true statement says the car stopped at 4.79 s, and one false statement says 5.29 s, half a second late. The project asks how large an error like that must be before a video checker notices it, and whether a language model does better than a simple motion rule.
+[![Preview image for the 2:59 research explainer video. Select it to play the video in your browser.](media/preview.jpg)](https://cdn.jsdelivr.net/gh/palak651/video-claim-verification@315ae49/media/explainer.mp4)
 
 The short answer is that the language model does not beat the pixel rule. On 148 same-sentence pairs from 25 scenes, the pixel motion rule won 128/148, against 96/148 for Qwen3-VL-4B at 4 fps and 103/148 at 8 fps (equal-scene win rates 0.870, 0.650 and 0.715). One paired transfer run at 4 and 8 fps found no clear accuracy transfer, with +0.4 points for count and +0.4 for position, each interval spanning zero.
 
