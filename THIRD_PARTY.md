@@ -2,7 +2,10 @@
 
 The MIT licence in `LICENSE` covers only the first-party material in this release (code, text and
 records written by Palak Rawat). It does not cover any third-party tool, model or asset, and nothing
-in this release relicenses them. No third-party code is included here.
+in this release relicenses them. No third-party code is included here. The edited explainer
+(`media/explainer.mp4`) and thumbnail (`media/preview.jpg`) include selected excerpts of clay renders
+and photoreal redraws; the MIT licence covers only their first-party parts, and the excerpts stay
+subject to the terms of the tools that produced them, as credited below.
 
 ## Tools and models used in the study
 
@@ -22,7 +25,8 @@ The exact product behind the photoreal redraws is unconfirmed; the v1 report nam
 
 ## Media and model dependencies deliberately excluded
 
-- All clay and photoreal videos, frames and contact sheets. The photoreal clips are outputs of a
+- All raw clay and photoreal study videos, frames and contact sheets (the selected excerpts in the
+  edited explainer and thumbnail are the only exception). The photoreal clips are outputs of a
   proprietary video model and the clay clips are renders made with third-party code.
 - Model weights (`yolo*.pt`, `sam2.1_*.pt`, Qwen3-VL weights).
 - The CodeV renderer and its dependencies (`third_party/`).

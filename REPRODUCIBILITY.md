@@ -1,7 +1,8 @@
 # Reproducibility
 
-This release contains first-party code, tests, documentation and text records. It does not contain
-videos, frames, model weights, third-party renderer code or the raw outputs of the Colab runs that are
+This release contains first-party code, tests, documentation and text records, plus the edited
+explainer video and its thumbnail (`media/explainer.mp4`, `media/preview.jpg`), which include selected
+excerpts. It does not contain the raw study videos, frames, model weights, third-party renderer code or the raw outputs of the Colab runs that are
 not listed below. No network, GPU or model call is needed for anything marked as running here.
 
 ## What runs
@@ -54,11 +55,14 @@ The v2 transfer, review and failure-study folders are not part of this release.
   integrity checker, the aggregate reports in Markdown, `audit.json`, `count_balanced.json`,
   `motion.json`, `timing_defs.json`, `fresh/manifest.json`, the five variant run files, the six
   model score summaries in `outputs/`, and the unassisted summary and tracker answers.
+- `media/explainer.mp4` and `media/preview.jpg`: the edited explainer and its thumbnail, which include
+  selected excerpts of study material. Nothing in the study depends on them.
 - `LICENSE`, `THIRD_PARTY.md`, `.gitignore` and `.gitattributes`.
 
 ## What is excluded
 
-- All videos and frames (`*.mp4`, render frames, contact sheets), because the photoreal clips are
+- All raw study videos and frames (`*.mp4` clips, render frames, contact sheets), other than the edited
+  explainer and thumbnail named above, because the photoreal clips are
   outputs of a proprietary video model and the clay clips are renders made with third-party code.
 - Model weights (`yolo*.pt`, `sam2.1_*.pt`, Qwen3-VL), the CodeV renderer and its dependencies, and
   the downloaded ffmpeg binary.
