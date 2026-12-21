@@ -1,0 +1,35 @@
+# local environments and secrets
+.venv/
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+
+# model weights and media (not part of this release)
+weights/
+models/
+*.mp4
+*.mov
+*.avi
+*.webm
+*.mkv
+
+# downloaded tools and third-party code
+tools/
+third_party/
+
+# generated frames, renders and scratch
+results/**/frames/
+results/**/render/
+photoreal/done/
+photoreal/upload/
+v2/fresh/clips/
+v2/scratch/
+v2/bundles/
+*.part
+
+# archives and logs
+*.zip
+*.log
