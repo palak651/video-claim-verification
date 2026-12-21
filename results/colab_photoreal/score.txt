@@ -1,0 +1,65 @@
+limits set on 10 clips, scores from 30 clips
+
+always
+  false alarms (true statements rejected):   0% [0%-0%] of 315
+  timing error 0.25 s: noticed   0% [0%-0%] of 30
+  timing error 0.5 s: noticed   0% [0%-0%] of 30
+  timing error 1.0 s: noticed   0% [0%-0%] of 30
+  timing error 2.0 s: noticed   0% [0%-0%] of 30
+  timing: smallest error noticed at least 80 % of the time: none tested
+  position error 4-10 % width: noticed   0% [0%-0%] of 39
+  position error 10-20 % width: noticed   0% [0%-0%] of 115
+  position error 20-40 % width: noticed   0% [0%-0%] of 47
+  position error 40-100 % width: noticed   0% [0%-0%] of 71
+  position: smallest error noticed at least 80 % of the time: none tested
+  count error 1: noticed   0% [0%-0%] of 30
+  count error 2: noticed   0% [0%-0%] of 30
+  roles error 1 (swapped): noticed   0% [0%-0%] of 30
+
+tracker  limits {'timing': 0.459, 'position': 2.5, 'count': 0.0, 'roles': 0.0}
+  false alarms (true statements rejected):   6% [3%-10%] of 315
+  timing error 0.25 s: noticed  17% [7%-30%] of 30
+  timing error 0.5 s: noticed  50% [33%-67%] of 30
+  timing error 1.0 s: noticed 100% [100%-100%] of 30
+  timing error 2.0 s: noticed  97% [90%-100%] of 30
+  timing: smallest error noticed at least 80 % of the time: 1.0 s
+  position error 4-10 % width: noticed 100% [100%-100%] of 39
+  position error 10-20 % width: noticed 100% [100%-100%] of 115
+  position error 20-40 % width: noticed 100% [100%-100%] of 47
+  position error 40-100 % width: noticed 100% [100%-100%] of 71
+  position: smallest error noticed at least 80 % of the time: 4 % width
+  count error 1: noticed  97% [90%-100%] of 30
+  count error 2: noticed 100% [100%-100%] of 30
+  roles error 1 (swapped): noticed 100% [100%-100%] of 30
+
+vlm  limits {'timing': 0.608, 'position': 0.608, 'count': 0.608, 'roles': 0.608}
+  false alarms (true statements rejected):  14% [9%-18%] of 315
+  timing error 0.25 s: noticed  10% [0%-20%] of 30
+  timing error 0.5 s: noticed  23% [10%-40%] of 30
+  timing error 1.0 s: noticed   3% [0%-10%] of 30
+  timing error 2.0 s: noticed  57% [40%-73%] of 30
+  timing: smallest error noticed at least 80 % of the time: none tested
+  position error 4-10 % width: noticed  62% [41%-80%] of 39
+  position error 10-20 % width: noticed  81% [72%-88%] of 115
+  position error 20-40 % width: noticed  89% [81%-97%] of 47
+  position error 40-100 % width: noticed  96% [91%-100%] of 71
+  position: smallest error noticed at least 80 % of the time: 10 % width
+  count error 1: noticed 100% [100%-100%] of 30
+  count error 2: noticed  80% [67%-93%] of 30
+  roles error 1 (swapped): noticed 100% [100%-100%] of 30
+
+vlm, one limit per type  limits {'timing': 0.484, 'position': 0.827, 'count': 0.001, 'roles': 0.531}
+  false alarms (true statements rejected):  16% [11%-22%] of 315
+  timing error 0.25 s: noticed  10% [0%-20%] of 30
+  timing error 0.5 s: noticed  23% [10%-40%] of 30
+  timing error 1.0 s: noticed   7% [0%-17%] of 30
+  timing error 2.0 s: noticed  73% [57%-87%] of 30
+  timing: smallest error noticed at least 80 % of the time: none tested
+  position error 4-10 % width: noticed  54% [34%-72%] of 39
+  position error 10-20 % width: noticed  74% [64%-83%] of 115
+  position error 20-40 % width: noticed  85% [76%-94%] of 47
+  position error 40-100 % width: noticed  96% [91%-100%] of 71
+  position: smallest error noticed at least 80 % of the time: 20 % width
+  count error 1: noticed 100% [100%-100%] of 30
+  count error 2: noticed 100% [100%-100%] of 30
+  roles error 1 (swapped): noticed 100% [100%-100%] of 30

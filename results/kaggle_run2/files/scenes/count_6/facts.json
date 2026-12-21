@@ -1,0 +1,447 @@
+{
+ "scene": "count_6",
+ "fps": 24.0,
+ "frames": 144,
+ "facts": [
+  {
+   "id": "count_6-00",
+   "type": "count",
+   "holds": true,
+   "error": 0,
+   "text": "Exactly 5 people appear in the video.",
+   "check": {
+    "what": "person",
+    "value": 5
+   }
+  },
+  {
+   "id": "count_6-01",
+   "type": "count",
+   "holds": true,
+   "error": 0,
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "check": {
+    "what": "all",
+    "value": 5
+   }
+  },
+  {
+   "id": "count_6-02",
+   "type": "count",
+   "holds": false,
+   "error": 1,
+   "text": "Exactly 4 people appear in the video.",
+   "check": {
+    "what": "person",
+    "value": 4
+   }
+  },
+  {
+   "id": "count_6-03",
+   "type": "count",
+   "holds": false,
+   "error": 2,
+   "text": "Exactly 7 objects (counting every person, car and ball) appear in the video.",
+   "check": {
+    "what": "all",
+    "value": 7
+   }
+  },
+  {
+   "id": "count_6-04",
+   "type": "timing",
+   "holds": true,
+   "error": 0,
+   "text": "The person in the purple shirt starts moving about 2.58 seconds into the video.",
+   "check": {
+    "object": "purple_person",
+    "what": "starts",
+    "value": 2.583
+   }
+  },
+  {
+   "id": "count_6-05",
+   "type": "timing",
+   "holds": true,
+   "error": 0,
+   "text": "The person in the purple shirt comes to a stop about 4.42 seconds into the video.",
+   "check": {
+    "object": "purple_person",
+    "what": "stops",
+    "value": 4.417
+   }
+  },
+  {
+   "id": "count_6-06",
+   "type": "timing",
+   "holds": false,
+   "error": 0.25,
+   "text": "The person in the purple shirt starts moving about 2.83 seconds into the video.",
+   "check": {
+    "object": "purple_person",
+    "what": "starts",
+    "value": 2.833
+   }
+  },
+  {
+   "id": "count_6-07",
+   "type": "timing",
+   "holds": false,
+   "error": 0.5,
+   "text": "The person in the purple shirt comes to a stop about 4.92 seconds into the video.",
+   "check": {
+    "object": "purple_person",
+    "what": "stops",
+    "value": 4.917
+   }
+  },
+  {
+   "id": "count_6-08",
+   "type": "timing",
+   "holds": false,
+   "error": 1.0,
+   "text": "The person in the purple shirt starts moving about 3.58 seconds into the video.",
+   "check": {
+    "object": "purple_person",
+    "what": "starts",
+    "value": 3.583
+   }
+  },
+  {
+   "id": "count_6-09",
+   "type": "timing",
+   "holds": false,
+   "error": 2.0,
+   "text": "The person in the purple shirt comes to a stop about 2.42 seconds into the video.",
+   "check": {
+    "object": "purple_person",
+    "what": "stops",
+    "value": 2.417
+   }
+  },
+  {
+   "id": "count_6-10",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the red shirt is in the left third of the picture.",
+   "check": {
+    "object": "red_person",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "count_6-11",
+   "type": "position",
+   "holds": false,
+   "error": 14.1,
+   "text": "At the start of the video, the person in the red shirt is in the middle third of the picture.",
+   "check": {
+    "object": "red_person",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "count_6-12",
+   "type": "position",
+   "holds": false,
+   "error": 47.4,
+   "text": "At the start of the video, the person in the red shirt is in the right third of the picture.",
+   "check": {
+    "object": "red_person",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "count_6-13",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the person in the red shirt is in the left third of the picture.",
+   "check": {
+    "object": "red_person",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "count_6-14",
+   "type": "position",
+   "holds": false,
+   "error": 14.1,
+   "text": "At the end of the video, the person in the red shirt is in the middle third of the picture.",
+   "check": {
+    "object": "red_person",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "count_6-15",
+   "type": "position",
+   "holds": false,
+   "error": 47.4,
+   "text": "At the end of the video, the person in the red shirt is in the right third of the picture.",
+   "check": {
+    "object": "red_person",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "count_6-16",
+   "type": "position",
+   "holds": false,
+   "error": 13.4,
+   "text": "At the start of the video, the person in the green shirt is in the left third of the picture.",
+   "check": {
+    "object": "green_person",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "count_6-17",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the green shirt is in the middle third of the picture.",
+   "check": {
+    "object": "green_person",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "count_6-18",
+   "type": "position",
+   "holds": false,
+   "error": 19.9,
+   "text": "At the start of the video, the person in the green shirt is in the right third of the picture.",
+   "check": {
+    "object": "green_person",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "count_6-19",
+   "type": "position",
+   "holds": false,
+   "error": 13.4,
+   "text": "At the end of the video, the person in the green shirt is in the left third of the picture.",
+   "check": {
+    "object": "green_person",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "count_6-20",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the person in the green shirt is in the middle third of the picture.",
+   "check": {
+    "object": "green_person",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "count_6-21",
+   "type": "position",
+   "holds": false,
+   "error": 19.9,
+   "text": "At the end of the video, the person in the green shirt is in the right third of the picture.",
+   "check": {
+    "object": "green_person",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "count_6-22",
+   "type": "position",
+   "holds": false,
+   "error": 25.9,
+   "text": "At the start of the video, the person in the yellow shirt is in the left third of the picture.",
+   "check": {
+    "object": "yellow_person",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "count_6-23",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the yellow shirt is in the middle third of the picture.",
+   "check": {
+    "object": "yellow_person",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "count_6-24",
+   "type": "position",
+   "holds": false,
+   "error": 7.5,
+   "text": "At the start of the video, the person in the yellow shirt is in the right third of the picture.",
+   "check": {
+    "object": "yellow_person",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "count_6-25",
+   "type": "position",
+   "holds": false,
+   "error": 25.9,
+   "text": "At the end of the video, the person in the yellow shirt is in the left third of the picture.",
+   "check": {
+    "object": "yellow_person",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "count_6-26",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the person in the yellow shirt is in the middle third of the picture.",
+   "check": {
+    "object": "yellow_person",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "count_6-27",
+   "type": "position",
+   "holds": false,
+   "error": 7.5,
+   "text": "At the end of the video, the person in the yellow shirt is in the right third of the picture.",
+   "check": {
+    "object": "yellow_person",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "count_6-28",
+   "type": "position",
+   "holds": false,
+   "error": 49.6,
+   "text": "At the start of the video, the person in the purple shirt is in the left third of the picture.",
+   "check": {
+    "object": "purple_person",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "count_6-29",
+   "type": "position",
+   "holds": false,
+   "error": 16.3,
+   "text": "At the start of the video, the person in the purple shirt is in the middle third of the picture.",
+   "check": {
+    "object": "purple_person",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "count_6-30",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the purple shirt is in the right third of the picture.",
+   "check": {
+    "object": "purple_person",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "count_6-31",
+   "type": "position",
+   "holds": false,
+   "error": 37.8,
+   "text": "At the end of the video, the person in the purple shirt is in the left third of the picture.",
+   "check": {
+    "object": "purple_person",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "count_6-32",
+   "type": "position",
+   "holds": false,
+   "error": 4.4,
+   "text": "At the end of the video, the person in the purple shirt is in the middle third of the picture.",
+   "check": {
+    "object": "purple_person",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "count_6-33",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the person in the purple shirt is in the right third of the picture.",
+   "check": {
+    "object": "purple_person",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "count_6-34",
+   "type": "roles",
+   "holds": true,
+   "error": 0,
+   "text": "The person in the purple shirt moves from one place to another, while the person in the red shirt stays in one place.",
+   "check": {
+    "what": "moves",
+    "first": "purple_person",
+    "second": "red_person"
+   }
+  },
+  {
+   "id": "count_6-35",
+   "type": "roles",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the red shirt is to the left of the person in the purple shirt.",
+   "check": {
+    "what": "starts_left",
+    "first": "red_person",
+    "second": "purple_person"
+   }
+  },
+  {
+   "id": "count_6-36",
+   "type": "roles",
+   "holds": false,
+   "error": 1,
+   "text": "The person in the red shirt moves from one place to another, while the person in the purple shirt stays in one place.",
+   "check": {
+    "what": "moves",
+    "first": "red_person",
+    "second": "purple_person"
+   }
+  }
+ ]
+}

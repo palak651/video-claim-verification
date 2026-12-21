@@ -1,0 +1,28 @@
+{
+ "scenes": [
+  "count_2",
+  "roles_5"
+ ],
+ "limits_assisted": {
+  "timing": 0.4583,
+  "position": 2.5,
+  "count": 0.0,
+  "roles": 0.0
+ },
+ "limits_unassisted": {
+  "timing": 0.4583,
+  "position": 2.5,
+  "count": 0.0,
+  "roles": 0.0
+ },
+ "unseen_statements": 0,
+ "assignments": {
+  "objects": 7,
+  "found": 7,
+  "not_found": [],
+  "ambiguous": [],
+  "wrong": [],
+  "fallback": [],
+  "median_hand_iou": 0.54
+ }
+}

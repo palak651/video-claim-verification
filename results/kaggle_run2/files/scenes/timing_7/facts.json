@@ -1,0 +1,303 @@
+{
+ "scene": "timing_7",
+ "fps": 24.0,
+ "frames": 144,
+ "facts": [
+  {
+   "id": "timing_7-00",
+   "type": "count",
+   "holds": true,
+   "error": 0,
+   "text": "Exactly 1 person appears in the video.",
+   "check": {
+    "what": "person",
+    "value": 1
+   }
+  },
+  {
+   "id": "timing_7-01",
+   "type": "count",
+   "holds": true,
+   "error": 0,
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "check": {
+    "what": "all",
+    "value": 2
+   }
+  },
+  {
+   "id": "timing_7-02",
+   "type": "count",
+   "holds": false,
+   "error": 1,
+   "text": "Exactly 2 people appear in the video.",
+   "check": {
+    "what": "person",
+    "value": 2
+   }
+  },
+  {
+   "id": "timing_7-03",
+   "type": "count",
+   "holds": false,
+   "error": 2,
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "check": {
+    "what": "all",
+    "value": 4
+   }
+  },
+  {
+   "id": "timing_7-04",
+   "type": "timing",
+   "holds": true,
+   "error": 0,
+   "text": "The green car starts moving about 2.54 seconds into the video.",
+   "check": {
+    "object": "green_car",
+    "what": "starts",
+    "value": 2.542
+   }
+  },
+  {
+   "id": "timing_7-05",
+   "type": "timing",
+   "holds": true,
+   "error": 0,
+   "text": "The green car comes to a stop about 4.96 seconds into the video.",
+   "check": {
+    "object": "green_car",
+    "what": "stops",
+    "value": 4.958
+   }
+  },
+  {
+   "id": "timing_7-06",
+   "type": "timing",
+   "holds": false,
+   "error": 0.25,
+   "text": "The green car starts moving about 2.29 seconds into the video.",
+   "check": {
+    "object": "green_car",
+    "what": "starts",
+    "value": 2.292
+   }
+  },
+  {
+   "id": "timing_7-07",
+   "type": "timing",
+   "holds": false,
+   "error": 0.5,
+   "text": "The green car comes to a stop about 4.46 seconds into the video.",
+   "check": {
+    "object": "green_car",
+    "what": "stops",
+    "value": 4.458
+   }
+  },
+  {
+   "id": "timing_7-08",
+   "type": "timing",
+   "holds": false,
+   "error": 1.0,
+   "text": "The green car starts moving about 1.54 seconds into the video.",
+   "check": {
+    "object": "green_car",
+    "what": "starts",
+    "value": 1.542
+   }
+  },
+  {
+   "id": "timing_7-09",
+   "type": "timing",
+   "holds": false,
+   "error": 2.0,
+   "text": "The green car comes to a stop about 2.96 seconds into the video.",
+   "check": {
+    "object": "green_car",
+    "what": "stops",
+    "value": 2.958
+   }
+  },
+  {
+   "id": "timing_7-10",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the blue shirt is in the left third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "timing_7-11",
+   "type": "position",
+   "holds": false,
+   "error": 9.8,
+   "text": "At the start of the video, the person in the blue shirt is in the middle third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "timing_7-12",
+   "type": "position",
+   "holds": false,
+   "error": 43.1,
+   "text": "At the start of the video, the person in the blue shirt is in the right third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "timing_7-13",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the person in the blue shirt is in the left third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "timing_7-14",
+   "type": "position",
+   "holds": false,
+   "error": 9.8,
+   "text": "At the end of the video, the person in the blue shirt is in the middle third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "timing_7-15",
+   "type": "position",
+   "holds": false,
+   "error": 43.1,
+   "text": "At the end of the video, the person in the blue shirt is in the right third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "timing_7-16",
+   "type": "position",
+   "holds": false,
+   "error": 43.8,
+   "text": "At the start of the video, the green car is in the left third of the picture.",
+   "check": {
+    "object": "green_car",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "timing_7-17",
+   "type": "position",
+   "holds": false,
+   "error": 10.5,
+   "text": "At the start of the video, the green car is in the middle third of the picture.",
+   "check": {
+    "object": "green_car",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "timing_7-18",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the green car is in the right third of the picture.",
+   "check": {
+    "object": "green_car",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "timing_7-19",
+   "type": "position",
+   "holds": false,
+   "error": 14.4,
+   "text": "At the end of the video, the green car is in the left third of the picture.",
+   "check": {
+    "object": "green_car",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "timing_7-20",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the green car is in the middle third of the picture.",
+   "check": {
+    "object": "green_car",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "timing_7-21",
+   "type": "position",
+   "holds": false,
+   "error": 18.9,
+   "text": "At the end of the video, the green car is in the right third of the picture.",
+   "check": {
+    "object": "green_car",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "timing_7-22",
+   "type": "roles",
+   "holds": true,
+   "error": 0,
+   "text": "The green car moves from one place to another, while the person in the blue shirt stays in one place.",
+   "check": {
+    "what": "moves",
+    "first": "green_car",
+    "second": "blue_person"
+   }
+  },
+  {
+   "id": "timing_7-23",
+   "type": "roles",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the blue shirt is to the left of the green car.",
+   "check": {
+    "what": "starts_left",
+    "first": "blue_person",
+    "second": "green_car"
+   }
+  },
+  {
+   "id": "timing_7-24",
+   "type": "roles",
+   "holds": false,
+   "error": 1,
+   "text": "The person in the blue shirt moves from one place to another, while the green car stays in one place.",
+   "check": {
+    "what": "moves",
+    "first": "blue_person",
+    "second": "green_car"
+   }
+  }
+ ]
+}

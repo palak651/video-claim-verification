@@ -1,0 +1,447 @@
+{
+ "scene": "count_3",
+ "fps": 24,
+ "frames": 144,
+ "facts": [
+  {
+   "id": "count_3-00",
+   "type": "count",
+   "holds": true,
+   "error": 0,
+   "text": "Exactly 2 people appear in the video.",
+   "check": {
+    "what": "person",
+    "value": 2
+   }
+  },
+  {
+   "id": "count_3-01",
+   "type": "count",
+   "holds": true,
+   "error": 0,
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "check": {
+    "what": "all",
+    "value": 4
+   }
+  },
+  {
+   "id": "count_3-02",
+   "type": "count",
+   "holds": false,
+   "error": 1,
+   "text": "Exactly 1 person appears in the video.",
+   "check": {
+    "what": "person",
+    "value": 1
+   }
+  },
+  {
+   "id": "count_3-03",
+   "type": "count",
+   "holds": false,
+   "error": 2,
+   "text": "Exactly 6 objects (counting every person, car and ball) appear in the video.",
+   "check": {
+    "what": "all",
+    "value": 6
+   }
+  },
+  {
+   "id": "count_3-04",
+   "type": "timing",
+   "holds": true,
+   "error": 0,
+   "text": "The person in the blue shirt starts moving about 1.96 seconds into the video.",
+   "check": {
+    "object": "blue_person",
+    "what": "starts",
+    "value": 1.958
+   }
+  },
+  {
+   "id": "count_3-05",
+   "type": "timing",
+   "holds": true,
+   "error": 0,
+   "text": "The person in the blue shirt comes to a stop about 4.21 seconds into the video.",
+   "check": {
+    "object": "blue_person",
+    "what": "stops",
+    "value": 4.208
+   }
+  },
+  {
+   "id": "count_3-06",
+   "type": "timing",
+   "holds": false,
+   "error": 0.25,
+   "text": "The person in the blue shirt starts moving about 2.21 seconds into the video.",
+   "check": {
+    "object": "blue_person",
+    "what": "starts",
+    "value": 2.208
+   }
+  },
+  {
+   "id": "count_3-07",
+   "type": "timing",
+   "holds": false,
+   "error": 0.5,
+   "text": "The person in the blue shirt comes to a stop about 3.71 seconds into the video.",
+   "check": {
+    "object": "blue_person",
+    "what": "stops",
+    "value": 3.708
+   }
+  },
+  {
+   "id": "count_3-08",
+   "type": "timing",
+   "holds": false,
+   "error": 1.0,
+   "text": "The person in the blue shirt starts moving about 2.96 seconds into the video.",
+   "check": {
+    "object": "blue_person",
+    "what": "starts",
+    "value": 2.958
+   }
+  },
+  {
+   "id": "count_3-09",
+   "type": "timing",
+   "holds": false,
+   "error": 2.0,
+   "text": "The person in the blue shirt comes to a stop about 2.21 seconds into the video.",
+   "check": {
+    "object": "blue_person",
+    "what": "stops",
+    "value": 2.208
+   }
+  },
+  {
+   "id": "count_3-10",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the blue shirt is in the left third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "count_3-11",
+   "type": "position",
+   "holds": false,
+   "error": 11.6,
+   "text": "At the start of the video, the person in the blue shirt is in the middle third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "count_3-12",
+   "type": "position",
+   "holds": false,
+   "error": 44.9,
+   "text": "At the start of the video, the person in the blue shirt is in the right third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "count_3-13",
+   "type": "position",
+   "holds": false,
+   "error": 17.6,
+   "text": "At the end of the video, the person in the blue shirt is in the left third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "count_3-14",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the person in the blue shirt is in the middle third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "count_3-15",
+   "type": "position",
+   "holds": false,
+   "error": 15.8,
+   "text": "At the end of the video, the person in the blue shirt is in the right third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "count_3-16",
+   "type": "position",
+   "holds": false,
+   "error": 25.6,
+   "text": "At the start of the video, the green ball is in the left third of the picture.",
+   "check": {
+    "object": "green_ball",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "count_3-17",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the green ball is in the middle third of the picture.",
+   "check": {
+    "object": "green_ball",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "count_3-18",
+   "type": "position",
+   "holds": false,
+   "error": 7.8,
+   "text": "At the start of the video, the green ball is in the right third of the picture.",
+   "check": {
+    "object": "green_ball",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "count_3-19",
+   "type": "position",
+   "holds": false,
+   "error": 25.6,
+   "text": "At the end of the video, the green ball is in the left third of the picture.",
+   "check": {
+    "object": "green_ball",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "count_3-20",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the green ball is in the middle third of the picture.",
+   "check": {
+    "object": "green_ball",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "count_3-21",
+   "type": "position",
+   "holds": false,
+   "error": 7.7,
+   "text": "At the end of the video, the green ball is in the right third of the picture.",
+   "check": {
+    "object": "green_ball",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "count_3-22",
+   "type": "position",
+   "holds": false,
+   "error": 45.9,
+   "text": "At the start of the video, the person in the orange shirt is in the left third of the picture.",
+   "check": {
+    "object": "orange_person",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "count_3-23",
+   "type": "position",
+   "holds": false,
+   "error": 12.6,
+   "text": "At the start of the video, the person in the orange shirt is in the middle third of the picture.",
+   "check": {
+    "object": "orange_person",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "count_3-24",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the orange shirt is in the right third of the picture.",
+   "check": {
+    "object": "orange_person",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "count_3-25",
+   "type": "position",
+   "holds": false,
+   "error": 45.4,
+   "text": "At the end of the video, the person in the orange shirt is in the left third of the picture.",
+   "check": {
+    "object": "orange_person",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "count_3-26",
+   "type": "position",
+   "holds": false,
+   "error": 12.1,
+   "text": "At the end of the video, the person in the orange shirt is in the middle third of the picture.",
+   "check": {
+    "object": "orange_person",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "count_3-27",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the person in the orange shirt is in the right third of the picture.",
+   "check": {
+    "object": "orange_person",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "count_3-28",
+   "type": "position",
+   "holds": false,
+   "error": 6.2,
+   "text": "At the start of the video, the red ball is in the left third of the picture.",
+   "check": {
+    "object": "red_ball",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "count_3-29",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the red ball is in the middle third of the picture.",
+   "check": {
+    "object": "red_ball",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "count_3-30",
+   "type": "position",
+   "holds": false,
+   "error": 27.1,
+   "text": "At the start of the video, the red ball is in the right third of the picture.",
+   "check": {
+    "object": "red_ball",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "count_3-31",
+   "type": "position",
+   "holds": false,
+   "error": 6.1,
+   "text": "At the end of the video, the red ball is in the left third of the picture.",
+   "check": {
+    "object": "red_ball",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "count_3-32",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the red ball is in the middle third of the picture.",
+   "check": {
+    "object": "red_ball",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "count_3-33",
+   "type": "position",
+   "holds": false,
+   "error": 27.2,
+   "text": "At the end of the video, the red ball is in the right third of the picture.",
+   "check": {
+    "object": "red_ball",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "count_3-34",
+   "type": "roles",
+   "holds": true,
+   "error": 0,
+   "text": "The person in the blue shirt moves from one place to another, while the green ball stays in one place.",
+   "check": {
+    "what": "moves",
+    "first": "blue_person",
+    "second": "green_ball"
+   }
+  },
+  {
+   "id": "count_3-35",
+   "type": "roles",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the blue shirt is to the left of the person in the orange shirt.",
+   "check": {
+    "what": "starts_left",
+    "first": "blue_person",
+    "second": "orange_person"
+   }
+  },
+  {
+   "id": "count_3-36",
+   "type": "roles",
+   "holds": false,
+   "error": 1,
+   "text": "The green ball moves from one place to another, while the person in the blue shirt stays in one place.",
+   "check": {
+    "what": "moves",
+    "first": "green_ball",
+    "second": "blue_person"
+   }
+  }
+ ]
+}

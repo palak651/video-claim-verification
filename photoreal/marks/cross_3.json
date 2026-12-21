@@ -1,0 +1,66 @@
+{
+ "scene": "cross_3",
+ "fps": 24,
+ "frames": 144,
+ "width": 640,
+ "height": 360,
+ "objects": {
+  "orange_person": {
+   "present": true,
+   "moves": true,
+   "start": 26,
+   "stop": 105,
+   "boxes": {
+    "0": [
+     116.3,
+     119.5,
+     158.9,
+     239.5
+    ],
+    "26": [
+     116.3,
+     108.3,
+     168.5,
+     241.6
+    ],
+    "105": [
+     490.7,
+     110.9,
+     536.5,
+     242.1
+    ],
+    "143": [
+     492.8,
+     119.5,
+     547.2,
+     241.6
+    ]
+   }
+  },
+  "purple_person": {
+   "present": true,
+   "moves": false,
+   "start": null,
+   "stop": null,
+   "boxes": {
+    "0": [
+     301.3,
+     115.7,
+     350.9,
+     251.2
+    ],
+    "143": [
+     307.7,
+     113.6,
+     347.7,
+     260.3
+    ]
+   }
+  }
+ },
+ "extra_people": 0,
+ "extra_other": 0,
+ "note": "",
+ "complete": true,
+ "saved": "2026-12-18T19:05:54.960Z"
+}

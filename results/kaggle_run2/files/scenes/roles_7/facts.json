@@ -1,0 +1,339 @@
+{
+ "scene": "roles_7",
+ "fps": 24.0,
+ "frames": 144,
+ "facts": [
+  {
+   "id": "roles_7-00",
+   "type": "count",
+   "holds": true,
+   "error": 0,
+   "text": "Exactly 2 people appear in the video.",
+   "check": {
+    "what": "person",
+    "value": 2
+   }
+  },
+  {
+   "id": "roles_7-01",
+   "type": "count",
+   "holds": true,
+   "error": 0,
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "check": {
+    "what": "all",
+    "value": 3
+   }
+  },
+  {
+   "id": "roles_7-02",
+   "type": "count",
+   "holds": false,
+   "error": 1,
+   "text": "Exactly 1 person appears in the video.",
+   "check": {
+    "what": "person",
+    "value": 1
+   }
+  },
+  {
+   "id": "roles_7-03",
+   "type": "count",
+   "holds": false,
+   "error": 2,
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "check": {
+    "what": "all",
+    "value": 5
+   }
+  },
+  {
+   "id": "roles_7-04",
+   "type": "timing",
+   "holds": true,
+   "error": 0,
+   "text": "The person in the blue shirt comes to a stop about 1.50 seconds into the video.",
+   "check": {
+    "object": "blue_person",
+    "what": "stops",
+    "value": 1.5
+   }
+  },
+  {
+   "id": "roles_7-05",
+   "type": "timing",
+   "holds": true,
+   "error": 0,
+   "text": "The person in the orange shirt starts moving about 2.54 seconds into the video.",
+   "check": {
+    "object": "orange_person",
+    "what": "starts",
+    "value": 2.542
+   }
+  },
+  {
+   "id": "roles_7-06",
+   "type": "timing",
+   "holds": false,
+   "error": 0.25,
+   "text": "The person in the blue shirt comes to a stop about 1.25 seconds into the video.",
+   "check": {
+    "object": "blue_person",
+    "what": "stops",
+    "value": 1.25
+   }
+  },
+  {
+   "id": "roles_7-07",
+   "type": "timing",
+   "holds": false,
+   "error": 0.5,
+   "text": "The person in the orange shirt starts moving about 3.04 seconds into the video.",
+   "check": {
+    "object": "orange_person",
+    "what": "starts",
+    "value": 3.042
+   }
+  },
+  {
+   "id": "roles_7-08",
+   "type": "timing",
+   "holds": false,
+   "error": 1.0,
+   "text": "The person in the blue shirt comes to a stop about 0.50 seconds into the video.",
+   "check": {
+    "object": "blue_person",
+    "what": "stops",
+    "value": 0.5
+   }
+  },
+  {
+   "id": "roles_7-09",
+   "type": "timing",
+   "holds": false,
+   "error": 2.0,
+   "text": "The person in the orange shirt starts moving about 4.54 seconds into the video.",
+   "check": {
+    "object": "orange_person",
+    "what": "starts",
+    "value": 4.542
+   }
+  },
+  {
+   "id": "roles_7-10",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the blue shirt is in the left third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "roles_7-11",
+   "type": "position",
+   "holds": false,
+   "error": 5.7,
+   "text": "At the start of the video, the person in the blue shirt is in the middle third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "roles_7-12",
+   "type": "position",
+   "holds": false,
+   "error": 39.0,
+   "text": "At the start of the video, the person in the blue shirt is in the right third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "roles_7-13",
+   "type": "position",
+   "holds": false,
+   "error": 15.4,
+   "text": "At the end of the video, the person in the blue shirt is in the left third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "roles_7-14",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the person in the blue shirt is in the middle third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "roles_7-15",
+   "type": "position",
+   "holds": false,
+   "error": 17.9,
+   "text": "At the end of the video, the person in the blue shirt is in the right third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "roles_7-16",
+   "type": "position",
+   "holds": false,
+   "error": 42.1,
+   "text": "At the start of the video, the person in the orange shirt is in the left third of the picture.",
+   "check": {
+    "object": "orange_person",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "roles_7-17",
+   "type": "position",
+   "holds": false,
+   "error": 8.8,
+   "text": "At the start of the video, the person in the orange shirt is in the middle third of the picture.",
+   "check": {
+    "object": "orange_person",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "roles_7-18",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the orange shirt is in the right third of the picture.",
+   "check": {
+    "object": "orange_person",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "roles_7-19",
+   "type": "position",
+   "holds": false,
+   "error": 39.1,
+   "text": "At the end of the video, the person in the orange shirt is in the left third of the picture.",
+   "check": {
+    "object": "orange_person",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "roles_7-20",
+   "type": "position",
+   "holds": false,
+   "error": 5.8,
+   "text": "At the end of the video, the person in the orange shirt is in the middle third of the picture.",
+   "check": {
+    "object": "orange_person",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "roles_7-21",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the person in the orange shirt is in the right third of the picture.",
+   "check": {
+    "object": "orange_person",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "roles_7-22",
+   "type": "position",
+   "holds": false,
+   "error": 26.3,
+   "text": "At the end of the video, the green ball is in the left third of the picture.",
+   "check": {
+    "object": "green_ball",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "roles_7-23",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the green ball is in the middle third of the picture.",
+   "check": {
+    "object": "green_ball",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "roles_7-24",
+   "type": "position",
+   "holds": false,
+   "error": 7.0,
+   "text": "At the end of the video, the green ball is in the right third of the picture.",
+   "check": {
+    "object": "green_ball",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "roles_7-25",
+   "type": "roles",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the person in the blue shirt is to the left of the person in the orange shirt.",
+   "check": {
+    "what": "ends_left",
+    "first": "blue_person",
+    "second": "orange_person"
+   }
+  },
+  {
+   "id": "roles_7-26",
+   "type": "roles",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the blue shirt is to the left of the person in the orange shirt.",
+   "check": {
+    "what": "starts_left",
+    "first": "blue_person",
+    "second": "orange_person"
+   }
+  },
+  {
+   "id": "roles_7-27",
+   "type": "roles",
+   "holds": false,
+   "error": 1,
+   "text": "At the end of the video, the person in the orange shirt is to the left of the person in the blue shirt.",
+   "check": {
+    "what": "ends_left",
+    "first": "orange_person",
+    "second": "blue_person"
+   }
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "scene": "cross_4",
+ "fps": 24,
+ "frames": 144,
+ "facts": [
+  {
+   "id": "cross_4-00",
+   "type": "count",
+   "holds": true,
+   "error": 0,
+   "text": "Exactly 1 person appears in the video.",
+   "check": {
+    "what": "person",
+    "value": 1
+   }
+  },
+  {
+   "id": "cross_4-01",
+   "type": "count",
+   "holds": true,
+   "error": 0,
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "check": {
+    "what": "all",
+    "value": 2
+   }
+  },
+  {
+   "id": "cross_4-02",
+   "type": "count",
+   "holds": false,
+   "error": 1,
+   "text": "Exactly 2 people appear in the video.",
+   "check": {
+    "what": "person",
+    "value": 2
+   }
+  },
+  {
+   "id": "cross_4-03",
+   "type": "count",
+   "holds": false,
+   "error": 2,
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "check": {
+    "what": "all",
+    "value": 4
+   }
+  },
+  {
+   "id": "cross_4-04",
+   "type": "timing",
+   "holds": true,
+   "error": 0,
+   "text": "The red car starts moving about 0.92 seconds into the video.",
+   "check": {
+    "object": "red_car",
+    "what": "starts",
+    "value": 0.917
+   }
+  },
+  {
+   "id": "cross_4-05",
+   "type": "timing",
+   "holds": true,
+   "error": 0,
+   "text": "The red car comes to a stop about 4.92 seconds into the video.",
+   "check": {
+    "object": "red_car",
+    "what": "stops",
+    "value": 4.917
+   }
+  },
+  {
+   "id": "cross_4-06",
+   "type": "timing",
+   "holds": false,
+   "error": 0.25,
+   "text": "The red car starts moving about 0.67 seconds into the video.",
+   "check": {
+    "object": "red_car",
+    "what": "starts",
+    "value": 0.667
+   }
+  },
+  {
+   "id": "cross_4-07",
+   "type": "timing",
+   "holds": false,
+   "error": 0.5,
+   "text": "The red car comes to a stop about 4.42 seconds into the video.",
+   "check": {
+    "object": "red_car",
+    "what": "stops",
+    "value": 4.417
+   }
+  },
+  {
+   "id": "cross_4-08",
+   "type": "timing",
+   "holds": false,
+   "error": 1.0,
+   "text": "The red car starts moving about 1.92 seconds into the video.",
+   "check": {
+    "object": "red_car",
+    "what": "starts",
+    "value": 1.917
+   }
+  },
+  {
+   "id": "cross_4-09",
+   "type": "timing",
+   "holds": false,
+   "error": 2.0,
+   "text": "The red car comes to a stop about 2.92 seconds into the video.",
+   "check": {
+    "object": "red_car",
+    "what": "stops",
+    "value": 2.917
+   }
+  },
+  {
+   "id": "cross_4-10",
+   "type": "position",
+   "holds": false,
+   "error": 39.2,
+   "text": "At the start of the video, the person in the blue shirt is in the left third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "cross_4-11",
+   "type": "position",
+   "holds": false,
+   "error": 5.9,
+   "text": "At the start of the video, the person in the blue shirt is in the middle third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "cross_4-12",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the blue shirt is in the right third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "cross_4-13",
+   "type": "position",
+   "holds": false,
+   "error": 39.0,
+   "text": "At the end of the video, the person in the blue shirt is in the left third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "cross_4-14",
+   "type": "position",
+   "holds": false,
+   "error": 5.7,
+   "text": "At the end of the video, the person in the blue shirt is in the middle third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "cross_4-15",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the person in the blue shirt is in the right third of the picture.",
+   "check": {
+    "object": "blue_person",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "cross_4-16",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the red car is in the left third of the picture.",
+   "check": {
+    "object": "red_car",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "cross_4-17",
+   "type": "position",
+   "holds": false,
+   "error": 17.5,
+   "text": "At the start of the video, the red car is in the middle third of the picture.",
+   "check": {
+    "object": "red_car",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "cross_4-18",
+   "type": "position",
+   "holds": false,
+   "error": 50.8,
+   "text": "At the start of the video, the red car is in the right third of the picture.",
+   "check": {
+    "object": "red_car",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "cross_4-19",
+   "type": "position",
+   "holds": false,
+   "error": 52.4,
+   "text": "At the end of the video, the red car is in the left third of the picture.",
+   "check": {
+    "object": "red_car",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "cross_4-20",
+   "type": "position",
+   "holds": false,
+   "error": 19.0,
+   "text": "At the end of the video, the red car is in the middle third of the picture.",
+   "check": {
+    "object": "red_car",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "cross_4-21",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the red car is in the right third of the picture.",
+   "check": {
+    "object": "red_car",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "cross_4-22",
+   "type": "roles",
+   "holds": true,
+   "error": 0,
+   "text": "The red car moves from one place to another, while the person in the blue shirt stays in one place.",
+   "check": {
+    "what": "moves",
+    "first": "red_car",
+    "second": "blue_person"
+   }
+  },
+  {
+   "id": "cross_4-23",
+   "type": "roles",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the red car is to the left of the person in the blue shirt.",
+   "check": {
+    "what": "starts_left",
+    "first": "red_car",
+    "second": "blue_person"
+   }
+  },
+  {
+   "id": "cross_4-24",
+   "type": "roles",
+   "holds": false,
+   "error": 1,
+   "text": "The person in the blue shirt moves from one place to another, while the red car stays in one place.",
+   "check": {
+    "what": "moves",
+    "first": "blue_person",
+    "second": "red_car"
+   }
+  }
+ ]
+}

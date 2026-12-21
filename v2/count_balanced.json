@@ -1,0 +1,3665 @@
+{
+ "schema": {
+  "version": "1.0",
+  "purpose": "Balanced count statements for a future checker run. No model has been run on them.",
+  "source": "True counts from the photoreal hand marks (photoreal/marks), read as in photoreal_facts.py; wording copied from make_facts.py.",
+  "fields": {
+   "scene": "photoreal scene name",
+   "split": "tuning or test, from TUNING in score.py",
+   "subject": "people (how many people) or total (people, cars and balls together)",
+   "error": "0 for a true statement; for a wrong one, how far the claimed number is from the true count",
+   "direction": "none for a true statement; higher or lower for a wrong one",
+   "text": "the statement, worded as in v1",
+   "label": "true or false"
+  },
+  "counts": "true count per scene: people and total",
+  "order": "statements are grouped by scene: true people, true total, then subject people/total, error 1/2, direction higher/lower"
+ },
+ "counts": {
+  "car_stop": {
+   "people": 1,
+   "total": 2
+  },
+  "count_2": {
+   "people": 4,
+   "total": 4
+  },
+  "count_3": {
+   "people": 2,
+   "total": 4
+  },
+  "count_4": {
+   "people": 3,
+   "total": 4
+  },
+  "count_5": {
+   "people": 2,
+   "total": 2
+  },
+  "count_6": {
+   "people": 5,
+   "total": 5
+  },
+  "count_7": {
+   "people": 1,
+   "total": 4
+  },
+  "count_8": {
+   "people": 1,
+   "total": 3
+  },
+  "count_walkers": {
+   "people": 3,
+   "total": 3
+  },
+  "cross_2": {
+   "people": 2,
+   "total": 2
+  },
+  "cross_3": {
+   "people": 2,
+   "total": 2
+  },
+  "cross_4": {
+   "people": 1,
+   "total": 2
+  },
+  "cross_5": {
+   "people": 1,
+   "total": 2
+  },
+  "cross_6": {
+   "people": 2,
+   "total": 2
+  },
+  "cross_7": {
+   "people": 2,
+   "total": 2
+  },
+  "cross_8": {
+   "people": 2,
+   "total": 2
+  },
+  "kick_roles": {
+   "people": 2,
+   "total": 3
+  },
+  "passing": {
+   "people": 2,
+   "total": 2
+  },
+  "place_2": {
+   "people": 2,
+   "total": 2
+  },
+  "place_3": {
+   "people": 1,
+   "total": 3
+  },
+  "place_4": {
+   "people": 1,
+   "total": 2
+  },
+  "place_5": {
+   "people": 2,
+   "total": 2
+  },
+  "place_6": {
+   "people": 2,
+   "total": 2
+  },
+  "place_7": {
+   "people": 1,
+   "total": 3
+  },
+  "place_8": {
+   "people": 2,
+   "total": 3
+  },
+  "roles_2": {
+   "people": 2,
+   "total": 2
+  },
+  "roles_3": {
+   "people": 2,
+   "total": 3
+  },
+  "roles_4": {
+   "people": 2,
+   "total": 2
+  },
+  "roles_5": {
+   "people": 1,
+   "total": 3
+  },
+  "roles_6": {
+   "people": 3,
+   "total": 3
+  },
+  "roles_7": {
+   "people": 2,
+   "total": 3
+  },
+  "roles_8": {
+   "people": 3,
+   "total": 3
+  },
+  "timing_2": {
+   "people": 2,
+   "total": 2
+  },
+  "timing_3": {
+   "people": 1,
+   "total": 2
+  },
+  "timing_4": {
+   "people": 1,
+   "total": 2
+  },
+  "timing_5": {
+   "people": 2,
+   "total": 2
+  },
+  "timing_6": {
+   "people": 2,
+   "total": 2
+  },
+  "timing_7": {
+   "people": 1,
+   "total": 2
+  },
+  "timing_8": {
+   "people": 2,
+   "total": 3
+  },
+  "walk_and_roll": {
+   "people": 1,
+   "total": 2
+  }
+ },
+ "statements": [
+  {
+   "scene": "car_stop",
+   "split": "tuning",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 1 person appears in the video.",
+   "label": true
+  },
+  {
+   "scene": "car_stop",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 2 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "car_stop",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "car_stop",
+   "split": "tuning",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "car_stop",
+   "split": "tuning",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "car_stop",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "car_stop",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "car_stop",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "car_stop",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 4 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "count_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 5 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 6 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 2 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "count_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 6 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_3",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "count_3",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_3",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_3",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_3",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_3",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "count_3",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_3",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_3",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 6 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_3",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_4",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 3 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "count_4",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_4",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 2 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_4",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 5 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_4",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_4",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "count_4",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_4",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_4",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 6 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_4",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_5",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "count_5",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_5",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_5",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_5",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_5",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "count_5",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_5",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_5",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_5",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_6",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 5 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "count_6",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 6 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_6",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_6",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 7 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_6",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_6",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "count_6",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 6 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_6",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_6",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 7 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_6",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_7",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 1 person appears in the video.",
+   "label": true
+  },
+  {
+   "scene": "count_7",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 2 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_7",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_7",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_7",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "count_7",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_7",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_7",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 6 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_7",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_8",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 1 person appears in the video.",
+   "label": true
+  },
+  {
+   "scene": "count_8",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 2 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_8",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_8",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_8",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "count_8",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_8",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_8",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_8",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_walkers",
+   "split": "tuning",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 3 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "count_walkers",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_walkers",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 2 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_walkers",
+   "split": "tuning",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 5 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_walkers",
+   "split": "tuning",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_walkers",
+   "split": "tuning",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "count_walkers",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_walkers",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_walkers",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "count_walkers",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "cross_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "cross_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_3",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "cross_3",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_3",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_3",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_3",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_3",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "cross_3",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_3",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_3",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_3",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_4",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 1 person appears in the video.",
+   "label": true
+  },
+  {
+   "scene": "cross_4",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 2 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_4",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_4",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_4",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "cross_4",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_4",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_4",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_4",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_5",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 1 person appears in the video.",
+   "label": true
+  },
+  {
+   "scene": "cross_5",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 2 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_5",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_5",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_5",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "cross_5",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_5",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_5",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_5",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_6",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "cross_6",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_6",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_6",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_6",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_6",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "cross_6",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_6",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_6",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_6",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_7",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "cross_7",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_7",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_7",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_7",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_7",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "cross_7",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_7",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_7",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_7",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_8",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "cross_8",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_8",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_8",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_8",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_8",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "cross_8",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_8",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_8",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "cross_8",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "kick_roles",
+   "split": "tuning",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "kick_roles",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "kick_roles",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "kick_roles",
+   "split": "tuning",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "kick_roles",
+   "split": "tuning",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "kick_roles",
+   "split": "tuning",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "kick_roles",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "kick_roles",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "kick_roles",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "kick_roles",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "passing",
+   "split": "tuning",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "passing",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "passing",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "passing",
+   "split": "tuning",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "passing",
+   "split": "tuning",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "passing",
+   "split": "tuning",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "passing",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "passing",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "passing",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "passing",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "place_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "place_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_3",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 1 person appears in the video.",
+   "label": true
+  },
+  {
+   "scene": "place_3",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 2 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_3",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_3",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_3",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "place_3",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_3",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_3",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_3",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_4",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 1 person appears in the video.",
+   "label": true
+  },
+  {
+   "scene": "place_4",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 2 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_4",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_4",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_4",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "place_4",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_4",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_4",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_4",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_5",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "place_5",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_5",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_5",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_5",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_5",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "place_5",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_5",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_5",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_5",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_6",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "place_6",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_6",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_6",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_6",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_6",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "place_6",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_6",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_6",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_6",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_7",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 1 person appears in the video.",
+   "label": true
+  },
+  {
+   "scene": "place_7",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 2 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_7",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_7",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_7",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "place_7",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_7",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_7",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_7",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_8",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "place_8",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_8",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_8",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_8",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_8",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "place_8",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_8",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_8",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "place_8",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "roles_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "roles_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_3",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "roles_3",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_3",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_3",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_3",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_3",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "roles_3",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_3",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_3",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_3",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_4",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "roles_4",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_4",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_4",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_4",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_4",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "roles_4",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_4",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_4",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_4",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_5",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 1 person appears in the video.",
+   "label": true
+  },
+  {
+   "scene": "roles_5",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 2 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_5",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_5",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_5",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "roles_5",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_5",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_5",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_5",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_6",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 3 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "roles_6",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_6",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 2 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_6",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 5 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_6",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_6",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "roles_6",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_6",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_6",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_6",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_7",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "roles_7",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_7",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_7",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_7",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_7",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "roles_7",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_7",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_7",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_7",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_8",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 3 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "roles_8",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_8",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 2 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_8",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 5 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_8",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_8",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "roles_8",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_8",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_8",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "roles_8",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "timing_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_2",
+   "split": "tuning",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "timing_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_2",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_3",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 1 person appears in the video.",
+   "label": true
+  },
+  {
+   "scene": "timing_3",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 2 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_3",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_3",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_3",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "timing_3",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_3",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_3",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_3",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_4",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 1 person appears in the video.",
+   "label": true
+  },
+  {
+   "scene": "timing_4",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 2 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_4",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_4",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_4",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "timing_4",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_4",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_4",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_4",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_5",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "timing_5",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_5",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_5",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_5",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_5",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "timing_5",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_5",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_5",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_5",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_6",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "timing_6",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_6",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_6",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_6",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_6",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "timing_6",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_6",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_6",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_6",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_7",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 1 person appears in the video.",
+   "label": true
+  },
+  {
+   "scene": "timing_7",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 2 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_7",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_7",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_7",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "timing_7",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_7",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_7",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_7",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_8",
+   "split": "test",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 people appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "timing_8",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_8",
+   "split": "test",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 person appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_8",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_8",
+   "split": "test",
+   "subject": "people",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_8",
+   "split": "test",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "timing_8",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_8",
+   "split": "test",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_8",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "timing_8",
+   "split": "test",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "walk_and_roll",
+   "split": "tuning",
+   "subject": "people",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 1 person appears in the video.",
+   "label": true
+  },
+  {
+   "scene": "walk_and_roll",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 2 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "walk_and_roll",
+   "split": "tuning",
+   "subject": "people",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 0 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "walk_and_roll",
+   "split": "tuning",
+   "subject": "people",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 3 people appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "walk_and_roll",
+   "split": "tuning",
+   "subject": "total",
+   "error": 0,
+   "direction": "none",
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "label": true
+  },
+  {
+   "scene": "walk_and_roll",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "higher",
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "walk_and_roll",
+   "split": "tuning",
+   "subject": "total",
+   "error": 1,
+   "direction": "lower",
+   "text": "Exactly 1 object (counting every person, car and ball) appears in the video.",
+   "label": false
+  },
+  {
+   "scene": "walk_and_roll",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "higher",
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  },
+  {
+   "scene": "walk_and_roll",
+   "split": "tuning",
+   "subject": "total",
+   "error": 2,
+   "direction": "lower",
+   "text": "Exactly 0 objects (counting every person, car and ball) appear in the video.",
+   "label": false
+  }
+ ]
+}

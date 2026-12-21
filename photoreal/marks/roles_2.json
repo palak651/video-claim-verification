@@ -1,0 +1,66 @@
+{
+ "scene": "roles_2",
+ "fps": 24,
+ "frames": 144,
+ "width": 640,
+ "height": 360,
+ "objects": {
+  "green_person": {
+   "present": true,
+   "moves": false,
+   "start": null,
+   "stop": null,
+   "boxes": {
+    "0": [
+     161.6,
+     106.7,
+     211.2,
+     251.7
+    ],
+    "143": [
+     169.1,
+     107.7,
+     206.9,
+     244.8
+    ]
+   }
+  },
+  "yellow_person": {
+   "present": true,
+   "moves": true,
+   "start": 33,
+   "stop": 97,
+   "boxes": {
+    "0": [
+     437.3,
+     112.5,
+     476.8,
+     250.1
+    ],
+    "33": [
+     440.5,
+     110.9,
+     476.8,
+     249.1
+    ],
+    "97": [
+     297.6,
+     113.1,
+     342.4,
+     250.7
+    ],
+    "143": [
+     296.5,
+     112.5,
+     338.1,
+     249.1
+    ]
+   }
+  }
+ },
+ "extra_people": 0,
+ "extra_other": 0,
+ "note": "",
+ "complete": true,
+ "saved": "2026-12-18T18:46:27.159Z"
+}

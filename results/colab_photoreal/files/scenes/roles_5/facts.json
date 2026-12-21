@@ -1,0 +1,375 @@
+{
+ "scene": "roles_5",
+ "fps": 24,
+ "frames": 144,
+ "facts": [
+  {
+   "id": "roles_5-00",
+   "type": "count",
+   "holds": true,
+   "error": 0,
+   "text": "Exactly 1 person appears in the video.",
+   "check": {
+    "what": "person",
+    "value": 1
+   }
+  },
+  {
+   "id": "roles_5-01",
+   "type": "count",
+   "holds": true,
+   "error": 0,
+   "text": "Exactly 3 objects (counting every person, car and ball) appear in the video.",
+   "check": {
+    "what": "all",
+    "value": 3
+   }
+  },
+  {
+   "id": "roles_5-02",
+   "type": "count",
+   "holds": false,
+   "error": 1,
+   "text": "Exactly 2 people appear in the video.",
+   "check": {
+    "what": "person",
+    "value": 2
+   }
+  },
+  {
+   "id": "roles_5-03",
+   "type": "count",
+   "holds": false,
+   "error": 2,
+   "text": "Exactly 5 objects (counting every person, car and ball) appear in the video.",
+   "check": {
+    "what": "all",
+    "value": 5
+   }
+  },
+  {
+   "id": "roles_5-04",
+   "type": "timing",
+   "holds": true,
+   "error": 0,
+   "text": "The blue car starts moving about 0.71 seconds into the video.",
+   "check": {
+    "object": "blue_car",
+    "what": "starts",
+    "value": 0.708
+   }
+  },
+  {
+   "id": "roles_5-05",
+   "type": "timing",
+   "holds": true,
+   "error": 0,
+   "text": "The red car starts moving about 0.92 seconds into the video.",
+   "check": {
+    "object": "red_car",
+    "what": "starts",
+    "value": 0.917
+   }
+  },
+  {
+   "id": "roles_5-06",
+   "type": "timing",
+   "holds": false,
+   "error": 0.25,
+   "text": "The blue car starts moving about 0.46 seconds into the video.",
+   "check": {
+    "object": "blue_car",
+    "what": "starts",
+    "value": 0.458
+   }
+  },
+  {
+   "id": "roles_5-07",
+   "type": "timing",
+   "holds": false,
+   "error": 0.5,
+   "text": "The red car starts moving about 1.42 seconds into the video.",
+   "check": {
+    "object": "red_car",
+    "what": "starts",
+    "value": 1.417
+   }
+  },
+  {
+   "id": "roles_5-08",
+   "type": "timing",
+   "holds": false,
+   "error": 1.0,
+   "text": "The blue car starts moving about 1.71 seconds into the video.",
+   "check": {
+    "object": "blue_car",
+    "what": "starts",
+    "value": 1.708
+   }
+  },
+  {
+   "id": "roles_5-09",
+   "type": "timing",
+   "holds": false,
+   "error": 2.0,
+   "text": "The red car starts moving about 2.92 seconds into the video.",
+   "check": {
+    "object": "red_car",
+    "what": "starts",
+    "value": 2.917
+   }
+  },
+  {
+   "id": "roles_5-10",
+   "type": "position",
+   "holds": false,
+   "error": 52.4,
+   "text": "At the start of the video, the blue car is in the left third of the picture.",
+   "check": {
+    "object": "blue_car",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "roles_5-11",
+   "type": "position",
+   "holds": false,
+   "error": 19.1,
+   "text": "At the start of the video, the blue car is in the middle third of the picture.",
+   "check": {
+    "object": "blue_car",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "roles_5-12",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the blue car is in the right third of the picture.",
+   "check": {
+    "object": "blue_car",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "roles_5-13",
+   "type": "position",
+   "holds": false,
+   "error": 38.6,
+   "text": "At the end of the video, the blue car is in the left third of the picture.",
+   "check": {
+    "object": "blue_car",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "roles_5-14",
+   "type": "position",
+   "holds": false,
+   "error": 5.2,
+   "text": "At the end of the video, the blue car is in the middle third of the picture.",
+   "check": {
+    "object": "blue_car",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "roles_5-15",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the blue car is in the right third of the picture.",
+   "check": {
+    "object": "blue_car",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "roles_5-16",
+   "type": "position",
+   "holds": false,
+   "error": 17.2,
+   "text": "At the start of the video, the person in the green shirt is in the left third of the picture.",
+   "check": {
+    "object": "green_person",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "roles_5-17",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the green shirt is in the middle third of the picture.",
+   "check": {
+    "object": "green_person",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "roles_5-18",
+   "type": "position",
+   "holds": false,
+   "error": 16.1,
+   "text": "At the start of the video, the person in the green shirt is in the right third of the picture.",
+   "check": {
+    "object": "green_person",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "roles_5-19",
+   "type": "position",
+   "holds": false,
+   "error": 17.5,
+   "text": "At the end of the video, the person in the green shirt is in the left third of the picture.",
+   "check": {
+    "object": "green_person",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "roles_5-20",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the person in the green shirt is in the middle third of the picture.",
+   "check": {
+    "object": "green_person",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "roles_5-21",
+   "type": "position",
+   "holds": false,
+   "error": 15.9,
+   "text": "At the end of the video, the person in the green shirt is in the right third of the picture.",
+   "check": {
+    "object": "green_person",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "roles_5-22",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the red car is in the left third of the picture.",
+   "check": {
+    "object": "red_car",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "roles_5-23",
+   "type": "position",
+   "holds": false,
+   "error": 19.7,
+   "text": "At the start of the video, the red car is in the middle third of the picture.",
+   "check": {
+    "object": "red_car",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "roles_5-24",
+   "type": "position",
+   "holds": false,
+   "error": 53.0,
+   "text": "At the start of the video, the red car is in the right third of the picture.",
+   "check": {
+    "object": "red_car",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "roles_5-25",
+   "type": "position",
+   "holds": false,
+   "error": 57.7,
+   "text": "At the end of the video, the red car is in the left third of the picture.",
+   "check": {
+    "object": "red_car",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "roles_5-26",
+   "type": "position",
+   "holds": false,
+   "error": 24.4,
+   "text": "At the end of the video, the red car is in the middle third of the picture.",
+   "check": {
+    "object": "red_car",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "roles_5-27",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the red car is in the right third of the picture.",
+   "check": {
+    "object": "red_car",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "roles_5-28",
+   "type": "roles",
+   "holds": true,
+   "error": 0,
+   "text": "The red car moves from one place to another, while the blue car stays in one place.",
+   "check": {
+    "what": "moves",
+    "first": "red_car",
+    "second": "blue_car"
+   }
+  },
+  {
+   "id": "roles_5-29",
+   "type": "roles",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the red car is to the left of the blue car.",
+   "check": {
+    "what": "starts_left",
+    "first": "red_car",
+    "second": "blue_car"
+   }
+  },
+  {
+   "id": "roles_5-30",
+   "type": "roles",
+   "holds": false,
+   "error": 1,
+   "text": "The blue car moves from one place to another, while the red car stays in one place.",
+   "check": {
+    "what": "moves",
+    "first": "blue_car",
+    "second": "red_car"
+   }
+  }
+ ]
+}

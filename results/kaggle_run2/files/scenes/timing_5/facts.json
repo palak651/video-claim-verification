@@ -1,0 +1,195 @@
+{
+ "scene": "timing_5",
+ "fps": 24.0,
+ "frames": 144,
+ "facts": [
+  {
+   "id": "timing_5-00",
+   "type": "count",
+   "holds": true,
+   "error": 0,
+   "text": "Exactly 2 people appear in the video.",
+   "check": {
+    "what": "person",
+    "value": 2
+   }
+  },
+  {
+   "id": "timing_5-01",
+   "type": "count",
+   "holds": true,
+   "error": 0,
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "check": {
+    "what": "all",
+    "value": 2
+   }
+  },
+  {
+   "id": "timing_5-02",
+   "type": "count",
+   "holds": false,
+   "error": 1,
+   "text": "Exactly 1 person appears in the video.",
+   "check": {
+    "what": "person",
+    "value": 1
+   }
+  },
+  {
+   "id": "timing_5-03",
+   "type": "count",
+   "holds": false,
+   "error": 2,
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "check": {
+    "what": "all",
+    "value": 4
+   }
+  },
+  {
+   "id": "timing_5-04",
+   "type": "timing",
+   "holds": true,
+   "error": 0,
+   "text": "The person in the yellow shirt starts moving about 3.04 seconds into the video.",
+   "check": {
+    "object": "yellow_person",
+    "what": "starts",
+    "value": 3.042
+   }
+  },
+  {
+   "id": "timing_5-05",
+   "type": "timing",
+   "holds": true,
+   "error": 0,
+   "text": "The person in the yellow shirt comes to a stop about 5.46 seconds into the video.",
+   "check": {
+    "object": "yellow_person",
+    "what": "stops",
+    "value": 5.458
+   }
+  },
+  {
+   "id": "timing_5-06",
+   "type": "timing",
+   "holds": false,
+   "error": 0.25,
+   "text": "The person in the yellow shirt starts moving about 2.79 seconds into the video.",
+   "check": {
+    "object": "yellow_person",
+    "what": "starts",
+    "value": 2.792
+   }
+  },
+  {
+   "id": "timing_5-07",
+   "type": "timing",
+   "holds": false,
+   "error": 0.5,
+   "text": "The person in the yellow shirt comes to a stop about 4.96 seconds into the video.",
+   "check": {
+    "object": "yellow_person",
+    "what": "stops",
+    "value": 4.958
+   }
+  },
+  {
+   "id": "timing_5-08",
+   "type": "timing",
+   "holds": false,
+   "error": 1.0,
+   "text": "The person in the yellow shirt starts moving about 4.04 seconds into the video.",
+   "check": {
+    "object": "yellow_person",
+    "what": "starts",
+    "value": 4.042
+   }
+  },
+  {
+   "id": "timing_5-09",
+   "type": "timing",
+   "holds": false,
+   "error": 2.0,
+   "text": "The person in the yellow shirt comes to a stop about 3.46 seconds into the video.",
+   "check": {
+    "object": "yellow_person",
+    "what": "stops",
+    "value": 3.458
+   }
+  },
+  {
+   "id": "timing_5-10",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the person in the yellow shirt is in the left third of the picture.",
+   "check": {
+    "object": "yellow_person",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "timing_5-11",
+   "type": "position",
+   "holds": false,
+   "error": 21.4,
+   "text": "At the end of the video, the person in the yellow shirt is in the middle third of the picture.",
+   "check": {
+    "object": "yellow_person",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "timing_5-12",
+   "type": "position",
+   "holds": false,
+   "error": 54.7,
+   "text": "At the end of the video, the person in the yellow shirt is in the right third of the picture.",
+   "check": {
+    "object": "yellow_person",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "timing_5-13",
+   "type": "roles",
+   "holds": true,
+   "error": 0,
+   "text": "The person in the yellow shirt moves from one place to another, while the person in the purple shirt stays in one place.",
+   "check": {
+    "what": "moves",
+    "first": "yellow_person",
+    "second": "purple_person"
+   }
+  },
+  {
+   "id": "timing_5-14",
+   "type": "roles",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the yellow shirt is to the left of the person in the purple shirt.",
+   "check": {
+    "what": "starts_left",
+    "first": "yellow_person",
+    "second": "purple_person"
+   }
+  },
+  {
+   "id": "timing_5-15",
+   "type": "roles",
+   "holds": false,
+   "error": 1,
+   "text": "The person in the purple shirt moves from one place to another, while the person in the yellow shirt stays in one place.",
+   "check": {
+    "what": "moves",
+    "first": "purple_person",
+    "second": "yellow_person"
+   }
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "scene": "cross_8",
+ "fps": 24,
+ "frames": 144,
+ "facts": [
+  {
+   "id": "cross_8-00",
+   "type": "count",
+   "holds": true,
+   "error": 0,
+   "text": "Exactly 2 people appear in the video.",
+   "check": {
+    "what": "person",
+    "value": 2
+   }
+  },
+  {
+   "id": "cross_8-01",
+   "type": "count",
+   "holds": true,
+   "error": 0,
+   "text": "Exactly 2 objects (counting every person, car and ball) appear in the video.",
+   "check": {
+    "what": "all",
+    "value": 2
+   }
+  },
+  {
+   "id": "cross_8-02",
+   "type": "count",
+   "holds": false,
+   "error": 1,
+   "text": "Exactly 1 person appears in the video.",
+   "check": {
+    "what": "person",
+    "value": 1
+   }
+  },
+  {
+   "id": "cross_8-03",
+   "type": "count",
+   "holds": false,
+   "error": 2,
+   "text": "Exactly 4 objects (counting every person, car and ball) appear in the video.",
+   "check": {
+    "what": "all",
+    "value": 4
+   }
+  },
+  {
+   "id": "cross_8-04",
+   "type": "timing",
+   "holds": true,
+   "error": 0,
+   "text": "The person in the orange shirt starts moving about 1.08 seconds into the video.",
+   "check": {
+    "object": "orange_person",
+    "what": "starts",
+    "value": 1.083
+   }
+  },
+  {
+   "id": "cross_8-05",
+   "type": "timing",
+   "holds": true,
+   "error": 0,
+   "text": "The person in the purple shirt starts moving about 1.08 seconds into the video.",
+   "check": {
+    "object": "purple_person",
+    "what": "starts",
+    "value": 1.083
+   }
+  },
+  {
+   "id": "cross_8-06",
+   "type": "timing",
+   "holds": false,
+   "error": 0.25,
+   "text": "The person in the orange shirt starts moving about 1.33 seconds into the video.",
+   "check": {
+    "object": "orange_person",
+    "what": "starts",
+    "value": 1.333
+   }
+  },
+  {
+   "id": "cross_8-07",
+   "type": "timing",
+   "holds": false,
+   "error": 0.5,
+   "text": "The person in the purple shirt starts moving about 1.58 seconds into the video.",
+   "check": {
+    "object": "purple_person",
+    "what": "starts",
+    "value": 1.583
+   }
+  },
+  {
+   "id": "cross_8-08",
+   "type": "timing",
+   "holds": false,
+   "error": 1.0,
+   "text": "The person in the orange shirt starts moving about 2.08 seconds into the video.",
+   "check": {
+    "object": "orange_person",
+    "what": "starts",
+    "value": 2.083
+   }
+  },
+  {
+   "id": "cross_8-09",
+   "type": "timing",
+   "holds": false,
+   "error": 2.0,
+   "text": "The person in the purple shirt starts moving about 3.08 seconds into the video.",
+   "check": {
+    "object": "purple_person",
+    "what": "starts",
+    "value": 3.083
+   }
+  },
+  {
+   "id": "cross_8-10",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the orange shirt is in the left third of the picture.",
+   "check": {
+    "object": "orange_person",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "cross_8-11",
+   "type": "position",
+   "holds": false,
+   "error": 16.9,
+   "text": "At the start of the video, the person in the orange shirt is in the middle third of the picture.",
+   "check": {
+    "object": "orange_person",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "cross_8-12",
+   "type": "position",
+   "holds": false,
+   "error": 50.2,
+   "text": "At the start of the video, the person in the orange shirt is in the right third of the picture.",
+   "check": {
+    "object": "orange_person",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "cross_8-13",
+   "type": "position",
+   "holds": false,
+   "error": 52.5,
+   "text": "At the end of the video, the person in the orange shirt is in the left third of the picture.",
+   "check": {
+    "object": "orange_person",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "cross_8-14",
+   "type": "position",
+   "holds": false,
+   "error": 19.2,
+   "text": "At the end of the video, the person in the orange shirt is in the middle third of the picture.",
+   "check": {
+    "object": "orange_person",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "cross_8-15",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the person in the orange shirt is in the right third of the picture.",
+   "check": {
+    "object": "orange_person",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "cross_8-16",
+   "type": "position",
+   "holds": false,
+   "error": 45.5,
+   "text": "At the start of the video, the person in the purple shirt is in the left third of the picture.",
+   "check": {
+    "object": "purple_person",
+    "moment": "start",
+    "third": 0
+   }
+  },
+  {
+   "id": "cross_8-17",
+   "type": "position",
+   "holds": false,
+   "error": 12.2,
+   "text": "At the start of the video, the person in the purple shirt is in the middle third of the picture.",
+   "check": {
+    "object": "purple_person",
+    "moment": "start",
+    "third": 1
+   }
+  },
+  {
+   "id": "cross_8-18",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the purple shirt is in the right third of the picture.",
+   "check": {
+    "object": "purple_person",
+    "moment": "start",
+    "third": 2
+   }
+  },
+  {
+   "id": "cross_8-19",
+   "type": "position",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the person in the purple shirt is in the left third of the picture.",
+   "check": {
+    "object": "purple_person",
+    "moment": "end",
+    "third": 0
+   }
+  },
+  {
+   "id": "cross_8-20",
+   "type": "position",
+   "holds": false,
+   "error": 11.7,
+   "text": "At the end of the video, the person in the purple shirt is in the middle third of the picture.",
+   "check": {
+    "object": "purple_person",
+    "moment": "end",
+    "third": 1
+   }
+  },
+  {
+   "id": "cross_8-21",
+   "type": "position",
+   "holds": false,
+   "error": 45.1,
+   "text": "At the end of the video, the person in the purple shirt is in the right third of the picture.",
+   "check": {
+    "object": "purple_person",
+    "moment": "end",
+    "third": 2
+   }
+  },
+  {
+   "id": "cross_8-22",
+   "type": "roles",
+   "holds": true,
+   "error": 0,
+   "text": "At the end of the video, the person in the purple shirt is to the left of the person in the orange shirt.",
+   "check": {
+    "what": "ends_left",
+    "first": "purple_person",
+    "second": "orange_person"
+   }
+  },
+  {
+   "id": "cross_8-23",
+   "type": "roles",
+   "holds": true,
+   "error": 0,
+   "text": "At the start of the video, the person in the orange shirt is to the left of the person in the purple shirt.",
+   "check": {
+    "what": "starts_left",
+    "first": "orange_person",
+    "second": "purple_person"
+   }
+  },
+  {
+   "id": "cross_8-24",
+   "type": "roles",
+   "holds": false,
+   "error": 1,
+   "text": "At the end of the video, the person in the orange shirt is to the left of the person in the purple shirt.",
+   "check": {
+    "what": "ends_left",
+    "first": "orange_person",
+    "second": "purple_person"
+   }
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "scene": "timing_3",
+ "fps": 24,
+ "frames": 144,
+ "width": 640,
+ "height": 360,
+ "objects": {
+  "blue_car": {
+   "present": true,
+   "moves": true,
+   "start": 10,
+   "stop": 115,
+   "boxes": {
+    "0": [
+     0,
+     144.5,
+     209.6,
+     232.5
+    ],
+    "10": [
+     1.1,
+     144,
+     209.1,
+     226.1
+    ],
+    "115": [
+     170.1,
+     147.2,
+     403.7,
+     225.6
+    ],
+    "143": [
+     165.9,
+     145.1,
+     405.9,
+     229.9
+    ]
+   }
+  },
+  "red_person": {
+   "present": true,
+   "moves": false,
+   "start": null,
+   "stop": null,
+   "boxes": {
+    "0": [
+     430.4,
+     144,
+     472.5,
+     207.5
+    ],
+    "143": [
+     429.3,
+     143.5,
+     472,
+     208.5
+    ]
+   }
+  }
+ },
+ "extra_people": 0,
+ "extra_other": 0,
+ "note": "",
+ "complete": true,
+ "saved": "2026-12-18T19:58:34.023Z"
+}

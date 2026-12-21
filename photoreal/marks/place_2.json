@@ -1,0 +1,66 @@
+{
+ "scene": "place_2",
+ "fps": 24,
+ "frames": 144,
+ "width": 640,
+ "height": 360,
+ "objects": {
+  "blue_person": {
+   "present": true,
+   "moves": false,
+   "start": null,
+   "stop": null,
+   "boxes": {
+    "0": [
+     302.9,
+     117.9,
+     348.3,
+     242.7
+    ],
+    "143": [
+     304,
+     116.3,
+     346.1,
+     243.7
+    ]
+   }
+  },
+  "red_person": {
+   "present": true,
+   "moves": true,
+   "start": 23,
+   "stop": 98,
+   "boxes": {
+    "0": [
+     69.3,
+     122.1,
+     121.6,
+     236.8
+    ],
+    "23": [
+     75.2,
+     118.9,
+     117.3,
+     235.7
+    ],
+    "98": [
+     527.5,
+     122.1,
+     572.8,
+     238.4
+    ],
+    "143": [
+     536,
+     116.3,
+     573.9,
+     236.3
+    ]
+   }
+  }
+ },
+ "extra_people": 0,
+ "extra_other": 0,
+ "note": "",
+ "complete": true,
+ "saved": "2026-12-18T18:45:12.839Z"
+}

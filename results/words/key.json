@@ -1,0 +1,464 @@
+{
+ "count_walkers-person_red-start-left": {
+  "group": "count_walkers-person_red-start",
+  "scene": "count_walkers",
+  "holds": true,
+  "away": 0,
+  "position": 8.8
+ },
+ "count_walkers-person_red-start-middle": {
+  "group": "count_walkers-person_red-start",
+  "scene": "count_walkers",
+  "holds": false,
+  "away": 1,
+  "position": 8.8
+ },
+ "count_walkers-person_red-start-right": {
+  "group": "count_walkers-person_red-start",
+  "scene": "count_walkers",
+  "holds": false,
+  "away": 2,
+  "position": 8.8
+ },
+ "count_walkers-person_red-end-left": {
+  "group": "count_walkers-person_red-end",
+  "scene": "count_walkers",
+  "holds": false,
+  "away": 1,
+  "position": 43.2
+ },
+ "count_walkers-person_red-end-middle": {
+  "group": "count_walkers-person_red-end",
+  "scene": "count_walkers",
+  "holds": true,
+  "away": 0,
+  "position": 43.2
+ },
+ "count_walkers-person_red-end-right": {
+  "group": "count_walkers-person_red-end",
+  "scene": "count_walkers",
+  "holds": false,
+  "away": 1,
+  "position": 43.2
+ },
+ "count_walkers-person_blue-start-left": {
+  "group": "count_walkers-person_blue-start",
+  "scene": "count_walkers",
+  "holds": true,
+  "away": 0,
+  "position": 21.8
+ },
+ "count_walkers-person_blue-start-middle": {
+  "group": "count_walkers-person_blue-start",
+  "scene": "count_walkers",
+  "holds": false,
+  "away": 1,
+  "position": 21.8
+ },
+ "count_walkers-person_blue-start-right": {
+  "group": "count_walkers-person_blue-start",
+  "scene": "count_walkers",
+  "holds": false,
+  "away": 2,
+  "position": 21.8
+ },
+ "count_walkers-person_blue-end-left": {
+  "group": "count_walkers-person_blue-end",
+  "scene": "count_walkers",
+  "holds": false,
+  "away": 1,
+  "position": 60.9
+ },
+ "count_walkers-person_blue-end-middle": {
+  "group": "count_walkers-person_blue-end",
+  "scene": "count_walkers",
+  "holds": true,
+  "away": 0,
+  "position": 60.9
+ },
+ "count_walkers-person_blue-end-right": {
+  "group": "count_walkers-person_blue-end",
+  "scene": "count_walkers",
+  "holds": false,
+  "away": 1,
+  "position": 60.9
+ },
+ "count_walkers-person_green-end-left": {
+  "group": "count_walkers-person_green-end",
+  "scene": "count_walkers",
+  "holds": false,
+  "away": 2,
+  "position": 73.4
+ },
+ "count_walkers-person_green-end-middle": {
+  "group": "count_walkers-person_green-end",
+  "scene": "count_walkers",
+  "holds": false,
+  "away": 1,
+  "position": 73.4
+ },
+ "count_walkers-person_green-end-right": {
+  "group": "count_walkers-person_green-end",
+  "scene": "count_walkers",
+  "holds": true,
+  "away": 0,
+  "position": 73.4
+ },
+ "car_stop-pedestrian-start-left": {
+  "group": "car_stop-pedestrian-start",
+  "scene": "car_stop",
+  "holds": false,
+  "away": 2,
+  "position": 86.9
+ },
+ "car_stop-pedestrian-start-middle": {
+  "group": "car_stop-pedestrian-start",
+  "scene": "car_stop",
+  "holds": false,
+  "away": 1,
+  "position": 86.9
+ },
+ "car_stop-pedestrian-start-right": {
+  "group": "car_stop-pedestrian-start",
+  "scene": "car_stop",
+  "holds": true,
+  "away": 0,
+  "position": 86.9
+ },
+ "car_stop-pedestrian-end-left": {
+  "group": "car_stop-pedestrian-end",
+  "scene": "car_stop",
+  "holds": false,
+  "away": 2,
+  "position": 86.9
+ },
+ "car_stop-pedestrian-end-middle": {
+  "group": "car_stop-pedestrian-end",
+  "scene": "car_stop",
+  "holds": false,
+  "away": 1,
+  "position": 86.9
+ },
+ "car_stop-pedestrian-end-right": {
+  "group": "car_stop-pedestrian-end",
+  "scene": "car_stop",
+  "holds": true,
+  "away": 0,
+  "position": 86.9
+ },
+ "car_stop-car-start-left": {
+  "group": "car_stop-car-start",
+  "scene": "car_stop",
+  "holds": true,
+  "away": 0,
+  "position": 24.1
+ },
+ "car_stop-car-start-middle": {
+  "group": "car_stop-car-start",
+  "scene": "car_stop",
+  "holds": false,
+  "away": 1,
+  "position": 24.1
+ },
+ "car_stop-car-start-right": {
+  "group": "car_stop-car-start",
+  "scene": "car_stop",
+  "holds": false,
+  "away": 2,
+  "position": 24.1
+ },
+ "car_stop-car-end-left": {
+  "group": "car_stop-car-end",
+  "scene": "car_stop",
+  "holds": false,
+  "away": 1,
+  "position": 50.0
+ },
+ "car_stop-car-end-middle": {
+  "group": "car_stop-car-end",
+  "scene": "car_stop",
+  "holds": true,
+  "away": 0,
+  "position": 50.0
+ },
+ "car_stop-car-end-right": {
+  "group": "car_stop-car-end",
+  "scene": "car_stop",
+  "holds": false,
+  "away": 1,
+  "position": 50.0
+ },
+ "walk_and_roll-P-start-left": {
+  "group": "walk_and_roll-P-start",
+  "scene": "walk_and_roll",
+  "holds": true,
+  "away": 0,
+  "position": 13.8
+ },
+ "walk_and_roll-P-start-middle": {
+  "group": "walk_and_roll-P-start",
+  "scene": "walk_and_roll",
+  "holds": false,
+  "away": 1,
+  "position": 13.8
+ },
+ "walk_and_roll-P-start-right": {
+  "group": "walk_and_roll-P-start",
+  "scene": "walk_and_roll",
+  "holds": false,
+  "away": 2,
+  "position": 13.8
+ },
+ "walk_and_roll-P-end-left": {
+  "group": "walk_and_roll-P-end",
+  "scene": "walk_and_roll",
+  "holds": false,
+  "away": 1,
+  "position": 38.1
+ },
+ "walk_and_roll-P-end-middle": {
+  "group": "walk_and_roll-P-end",
+  "scene": "walk_and_roll",
+  "holds": true,
+  "away": 0,
+  "position": 38.1
+ },
+ "walk_and_roll-P-end-right": {
+  "group": "walk_and_roll-P-end",
+  "scene": "walk_and_roll",
+  "holds": false,
+  "away": 1,
+  "position": 38.1
+ },
+ "walk_and_roll-ball-start-left": {
+  "group": "walk_and_roll-ball-start",
+  "scene": "walk_and_roll",
+  "holds": false,
+  "away": 2,
+  "position": 80.5
+ },
+ "walk_and_roll-ball-start-middle": {
+  "group": "walk_and_roll-ball-start",
+  "scene": "walk_and_roll",
+  "holds": false,
+  "away": 1,
+  "position": 80.5
+ },
+ "walk_and_roll-ball-start-right": {
+  "group": "walk_and_roll-ball-start",
+  "scene": "walk_and_roll",
+  "holds": true,
+  "away": 0,
+  "position": 80.5
+ },
+ "walk_and_roll-ball-end-left": {
+  "group": "walk_and_roll-ball-end",
+  "scene": "walk_and_roll",
+  "holds": false,
+  "away": 1,
+  "position": 60.0
+ },
+ "walk_and_roll-ball-end-middle": {
+  "group": "walk_and_roll-ball-end",
+  "scene": "walk_and_roll",
+  "holds": true,
+  "away": 0,
+  "position": 60.0
+ },
+ "walk_and_roll-ball-end-right": {
+  "group": "walk_and_roll-ball-end",
+  "scene": "walk_and_roll",
+  "holds": false,
+  "away": 1,
+  "position": 60.0
+ },
+ "kick_roles-person_red-start-left": {
+  "group": "kick_roles-person_red-start",
+  "scene": "kick_roles",
+  "holds": true,
+  "away": 0,
+  "position": 14.5
+ },
+ "kick_roles-person_red-start-middle": {
+  "group": "kick_roles-person_red-start",
+  "scene": "kick_roles",
+  "holds": false,
+  "away": 1,
+  "position": 14.5
+ },
+ "kick_roles-person_red-start-right": {
+  "group": "kick_roles-person_red-start",
+  "scene": "kick_roles",
+  "holds": false,
+  "away": 2,
+  "position": 14.5
+ },
+ "kick_roles-person_red-end-left": {
+  "group": "kick_roles-person_red-end",
+  "scene": "kick_roles",
+  "holds": true,
+  "away": 0,
+  "position": 28.5
+ },
+ "kick_roles-person_red-end-middle": {
+  "group": "kick_roles-person_red-end",
+  "scene": "kick_roles",
+  "holds": false,
+  "away": 1,
+  "position": 28.5
+ },
+ "kick_roles-person_red-end-right": {
+  "group": "kick_roles-person_red-end",
+  "scene": "kick_roles",
+  "holds": false,
+  "away": 2,
+  "position": 28.5
+ },
+ "kick_roles-person_blue-start-left": {
+  "group": "kick_roles-person_blue-start",
+  "scene": "kick_roles",
+  "holds": false,
+  "away": 2,
+  "position": 82.1
+ },
+ "kick_roles-person_blue-start-middle": {
+  "group": "kick_roles-person_blue-start",
+  "scene": "kick_roles",
+  "holds": false,
+  "away": 1,
+  "position": 82.1
+ },
+ "kick_roles-person_blue-start-right": {
+  "group": "kick_roles-person_blue-start",
+  "scene": "kick_roles",
+  "holds": true,
+  "away": 0,
+  "position": 82.1
+ },
+ "kick_roles-person_blue-end-left": {
+  "group": "kick_roles-person_blue-end",
+  "scene": "kick_roles",
+  "holds": false,
+  "away": 2,
+  "position": 82.1
+ },
+ "kick_roles-person_blue-end-middle": {
+  "group": "kick_roles-person_blue-end",
+  "scene": "kick_roles",
+  "holds": false,
+  "away": 1,
+  "position": 82.1
+ },
+ "kick_roles-person_blue-end-right": {
+  "group": "kick_roles-person_blue-end",
+  "scene": "kick_roles",
+  "holds": true,
+  "away": 0,
+  "position": 82.1
+ },
+ "kick_roles-ball-end-left": {
+  "group": "kick_roles-ball-end",
+  "scene": "kick_roles",
+  "holds": false,
+  "away": 1,
+  "position": 58.8
+ },
+ "kick_roles-ball-end-middle": {
+  "group": "kick_roles-ball-end",
+  "scene": "kick_roles",
+  "holds": true,
+  "away": 0,
+  "position": 58.8
+ },
+ "kick_roles-ball-end-right": {
+  "group": "kick_roles-ball-end",
+  "scene": "kick_roles",
+  "holds": false,
+  "away": 1,
+  "position": 58.8
+ },
+ "passing-person_red-start-left": {
+  "group": "passing-person_red-start",
+  "scene": "passing",
+  "holds": true,
+  "away": 0,
+  "position": 20.5
+ },
+ "passing-person_red-start-middle": {
+  "group": "passing-person_red-start",
+  "scene": "passing",
+  "holds": false,
+  "away": 1,
+  "position": 20.5
+ },
+ "passing-person_red-start-right": {
+  "group": "passing-person_red-start",
+  "scene": "passing",
+  "holds": false,
+  "away": 2,
+  "position": 20.5
+ },
+ "passing-person_red-end-left": {
+  "group": "passing-person_red-end",
+  "scene": "passing",
+  "holds": false,
+  "away": 2,
+  "position": 80.0
+ },
+ "passing-person_red-end-middle": {
+  "group": "passing-person_red-end",
+  "scene": "passing",
+  "holds": false,
+  "away": 1,
+  "position": 80.0
+ },
+ "passing-person_red-end-right": {
+  "group": "passing-person_red-end",
+  "scene": "passing",
+  "holds": true,
+  "away": 0,
+  "position": 80.0
+ },
+ "passing-person_blue-start-left": {
+  "group": "passing-person_blue-start",
+  "scene": "passing",
+  "holds": false,
+  "away": 2,
+  "position": 77.1
+ },
+ "passing-person_blue-start-middle": {
+  "group": "passing-person_blue-start",
+  "scene": "passing",
+  "holds": false,
+  "away": 1,
+  "position": 77.1
+ },
+ "passing-person_blue-start-right": {
+  "group": "passing-person_blue-start",
+  "scene": "passing",
+  "holds": true,
+  "away": 0,
+  "position": 77.1
+ },
+ "passing-person_blue-end-left": {
+  "group": "passing-person_blue-end",
+  "scene": "passing",
+  "holds": true,
+  "away": 0,
+  "position": 22.5
+ },
+ "passing-person_blue-end-middle": {
+  "group": "passing-person_blue-end",
+  "scene": "passing",
+  "holds": false,
+  "away": 1,
+  "position": 22.5
+ },
+ "passing-person_blue-end-right": {
+  "group": "passing-person_blue-end",
+  "scene": "passing",
+  "holds": false,
+  "away": 2,
+  "position": 22.5
+ }
+}

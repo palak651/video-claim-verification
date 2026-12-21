@@ -1,0 +1,106 @@
+{
+ "scene": "count_4",
+ "fps": 24,
+ "frames": 144,
+ "width": 640,
+ "height": 360,
+ "objects": {
+  "blue_car": {
+   "present": true,
+   "moves": false,
+   "start": null,
+   "stop": null,
+   "boxes": {
+    "0": [
+     67.7,
+     161.6,
+     202.1,
+     221.3
+    ],
+    "143": [
+     68.3,
+     167.5,
+     203.7,
+     215.5
+    ]
+   }
+  },
+  "green_person": {
+   "present": true,
+   "moves": true,
+   "start": 34,
+   "stop": 97,
+   "boxes": {
+    "0": [
+     397.9,
+     156.3,
+     420.8,
+     200.5
+    ],
+    "34": [
+     399.5,
+     157.9,
+     419.7,
+     201.6
+    ],
+    "97": [
+     471.5,
+     155.7,
+     491.7,
+     202.7
+    ],
+    "143": [
+     472.5,
+     155.7,
+     496.5,
+     201.1
+    ]
+   }
+  },
+  "purple_person": {
+   "present": true,
+   "moves": false,
+   "start": null,
+   "stop": null,
+   "boxes": {
+    "0": [
+     312.5,
+     155.2,
+     334.4,
+     202.1
+    ],
+    "143": [
+     313.1,
+     153.1,
+     336,
+     201.6
+    ]
+   }
+  },
+  "red_person": {
+   "present": true,
+   "moves": false,
+   "start": null,
+   "stop": null,
+   "boxes": {
+    "0": [
+     183.5,
+     154.7,
+     206.4,
+     198.4
+    ],
+    "143": [
+     185.6,
+     155.2,
+     201.6,
+     193.1
+    ]
+   }
+  }
+ },
+ "extra_people": 0,
+ "extra_other": 0,
+ "note": "",
+ "complete": true,
+ "saved": "2026-12-18T18:56:03.496Z"
+}

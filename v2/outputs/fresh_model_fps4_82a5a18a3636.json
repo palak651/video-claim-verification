@@ -1,0 +1,110 @@
+{
+ "name": "Qwen3-VL-4B-Instruct, fps4",
+ "notes": [
+  "Run `82a5a18a3636`, revision `ebb281ec70b05090aa6165b016eac8ec08e71b17`, float16, seed 0, transformers 4.57.1, torch 2.14.1+cu130, GPU Tesla T4",
+  "Score: share of the Yes tokens among the Yes and No tokens at the first answer position"
+ ],
+ "label": "fresh experiment",
+ "manifest_fingerprint": "0543089ef0d81fa661ad7b02a1ef688e4c24a0a9f6c4ebe8729cac653b582a9c",
+ "tuning": {
+  "scenes": 8,
+  "events": 10,
+  "pairs": 40,
+  "queries": 80,
+  "threshold": 0.5273155868053436
+ },
+ "test": {
+  "scenes": 25,
+  "events": 37,
+  "pairs": 148,
+  "queries": 296,
+  "difference": 0.08991180362703745,
+  "interval95": [
+   0.05930381352081895,
+   0.12370754636533093
+  ],
+  "wins": 96,
+  "ties": 0,
+  "losses": 52,
+  "win_share": 0.65,
+  "tie_share": 0.0,
+  "both_correct_share": 0.15
+ },
+ "test_by_gap_seconds": {
+  "0.5": {
+   "scenes": 25,
+   "events": 37,
+   "pairs": 74,
+   "queries": 148,
+   "difference": 0.04995901418849826,
+   "interval95": [
+    0.025526622515171765,
+    0.0758668939396739
+   ],
+   "wins": 44,
+   "ties": 0,
+   "losses": 30,
+   "win_share": 0.6,
+   "tie_share": 0.0,
+   "both_correct_share": 0.07
+  },
+  "1.0": {
+   "scenes": 25,
+   "events": 37,
+   "pairs": 74,
+   "queries": 148,
+   "difference": 0.12986459306557663,
+   "interval95": [
+    0.08183414733037353,
+    0.181866414147662
+   ],
+   "wins": 52,
+   "ties": 0,
+   "losses": 22,
+   "win_share": 0.7,
+   "tie_share": 0.0,
+   "both_correct_share": 0.23
+  }
+ },
+ "test_by_action": {
+  "starts": {
+   "scenes": 15,
+   "events": 15,
+   "pairs": 60,
+   "queries": 120,
+   "difference": 0.14730780964600854,
+   "interval95": [
+    0.08427650259691291,
+    0.21517836142835828
+   ],
+   "wins": 40,
+   "ties": 0,
+   "losses": 20,
+   "win_share": 0.6666666666666666,
+   "tie_share": 0.0,
+   "both_correct_share": 0.25
+  },
+  "stops": {
+   "scenes": 22,
+   "events": 22,
+   "pairs": 88,
+   "queries": 176,
+   "difference": 0.07762941684235226,
+   "interval95": [
+    0.048684878359464084,
+    0.11131228108636358
+   ],
+   "wins": 56,
+   "ties": 0,
+   "losses": 32,
+   "win_share": 0.6363636363636364,
+   "tie_share": 0.0,
+   "both_correct_share": 0.13636363636363635
+  }
+ },
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 20261220,
+  "unit": "scene"
+ }
+}

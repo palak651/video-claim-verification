@@ -1,0 +1,126 @@
+{
+ "scene": "count_6",
+ "fps": 24,
+ "frames": 144,
+ "width": 640,
+ "height": 360,
+ "objects": {
+  "blue_person": {
+   "present": true,
+   "moves": false,
+   "start": null,
+   "stop": null,
+   "boxes": {
+    "0": [
+     181.3,
+     101.9,
+     236.3,
+     276.8
+    ],
+    "143": [
+     186.1,
+     104,
+     241.1,
+     280
+    ]
+   }
+  },
+  "green_person": {
+   "present": true,
+   "moves": false,
+   "start": null,
+   "stop": null,
+   "boxes": {
+    "0": [
+     279.5,
+     115.7,
+     320,
+     255.5
+    ],
+    "143": [
+     281.1,
+     118.9,
+     328,
+     259.7
+    ]
+   }
+  },
+  "purple_person": {
+   "present": true,
+   "moves": true,
+   "start": 60,
+   "stop": 107,
+   "boxes": {
+    "0": [
+     512.5,
+     114.1,
+     549.9,
+     260.8
+    ],
+    "60": [
+     510.9,
+     112,
+     556.8,
+     258.7
+    ],
+    "107": [
+     428.8,
+     111.5,
+     482.1,
+     257.6
+    ],
+    "143": [
+     434.1,
+     112.5,
+     483.7,
+     262.4
+    ]
+   }
+  },
+  "red_person": {
+   "present": true,
+   "moves": false,
+   "start": null,
+   "stop": null,
+   "boxes": {
+    "0": [
+     106.1,
+     115.2,
+     154.1,
+     244.8
+    ],
+    "143": [
+     103.5,
+     114.1,
+     157.3,
+     246.9
+    ]
+   }
+  },
+  "yellow_person": {
+   "present": true,
+   "moves": false,
+   "start": null,
+   "stop": null,
+   "boxes": {
+    "0": [
+     347.7,
+     108.3,
+     405.3,
+     264.5
+    ],
+    "143": [
+     355.2,
+     108.3,
+     410.1,
+     266.7
+    ]
+   }
+  }
+ },
+ "extra_people": 0,
+ "extra_other": 0,
+ "note": "",
+ "complete": true,
+ "saved": "2026-12-18T18:59:17.180Z"
+}
